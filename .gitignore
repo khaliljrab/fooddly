@@ -1,0 +1,17 @@
+node_modules/
+.next/
+dist/
+build/
+.pnpm-store/
+*.local
+.env
+.env.local
+.DS_Store
+*.log
+*.db
+.dart_tool/
+.idea/
+*.iml
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+firebase_options.dart

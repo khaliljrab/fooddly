@@ -1,0 +1,27 @@
+{
+  "name": "fooddly",
+  "private": true,
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "lint:fix": "turbo lint:fix",
+    "db:generate": "pnpm --filter @fooddly/db generate",
+    "db:migrate": "pnpm --filter @fooddly/db migrate",
+    "db:push": "pnpm --filter @fooddly/db push",
+    "db:studio": "pnpm --filter @fooddly/db studio",
+    "db:seed": "pnpm --filter @fooddly/db seed",
+    "flutter:analyze": "cd apps/driver && flutter analyze",
+    "flutter:test": "cd apps/driver && flutter test",
+    "test": "turbo test"
+  },
+  "devDependencies": {
+    "turbo": "^1.13.0",
+    "typescript": "^5.5.0"
+  },
+  "packageManager": "pnpm@9.1.0",
+  "engines": {
+    "node": ">=18"
+  }
+}
